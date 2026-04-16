@@ -67,7 +67,20 @@ body {
   width: 100%;
 }
 /* LAYOUT */
+.email-link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
 
+.email-link:hover {
+  background: #e0e7ff;
+  color: #1e40af;
+  text-decoration: none;
+}
 .social-links {
   display: flex;
   gap: 15px;
@@ -277,3 +290,4 @@ body {
     padding: 4px 8px;
   }
 }
+
